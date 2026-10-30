@@ -69,7 +69,7 @@
     </traitCandidates>
     <triggerHediffs>
       <li MayRequire="zwei2stein.TribalTrophies">
-        <hediff>TribalTrophies_Scalping_Scalped</hediff>
+        <hediff>TribalTrophies_Scalping_Hediff_Scalped</hediff>
         <ignoreCooldown>true</ignoreCooldown>
         <chance>1</chance>
       </li>
