@@ -65,7 +65,7 @@
       <rulesStrings>
         <li>r_name(p=2)->[personal_names] [personal_names]</li>
         <li>r_name->[personal_names] [personal_prefix][personal_suffix]</li>
-        <li>r_name->[personal_prefix]-[personal_suffix] [personal_names]</li>
+        <li>r_name->[personal_prefix]'[personal_suffix] [personal_names]</li>
         <li>r_name->[personal_prefix]-[personal_suffix] [personal_names]</li>
         <li>r_name->[TerrainFeatures] [personal_names]</li>
         <li>r_name->[ColorBadass] [personal_names]</li>
@@ -77,7 +77,7 @@
         <li>r_name->[personal_prefix][ColorBadass] [personal_names]</li>
 
         <li>r_name->[TerrainFeatures]-[personal_suffix] [personal_names]</li>
-        <li>r_name->[ColorBadass]-[personal_suffix] [personal_names]</li>
+        <li>r_name->[ColorBadass]'[personal_suffix] [personal_names]</li>
         <li>r_name->[personal_prefix]-[TerrainFeatures] [personal_names]</li>
         <li>r_name->[personal_prefix]-[ColorBadass] [personal_names]</li>
         
@@ -86,7 +86,7 @@
         <li>r_name->[personal_names] '[Bodyparts]' [personal_names]</li>
         <li>r_name->[personal_names] '[NaturalObject]' [personal_names]</li>
         
-        <li>r_name->[personal_names] '[Bodyparts]-[personal_suffix]' [personal_names]</li>
+        <li>r_name->[personal_names] '[Bodyparts]'[personal_suffix]' [personal_names]</li>
         <li>r_name->[personal_names] '[NaturalObject]-[personal_suffix]' [personal_names]</li>
         <li>r_name->[personal_names] '[personal_prefix]-[Bodyparts]' [personal_names]</li>
         <li>r_name->[personal_names] '[personal_prefix]-[NaturalObject]' [personal_names]</li>
