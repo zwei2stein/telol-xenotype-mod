@@ -62,6 +62,12 @@
           <allowRoofed>false</allowRoofed>
           <count>6</count>
         </li>
+        <li Class="ScenPart_StartingThing_Defined" MayRequire="zwei2stein.TribalAmulets">
+          <def>StartingThing_Defined</def>
+          <thingDef>TribalAmulets_Amulet_Smokeleaf</thingDef>
+          <stuff>Leather_Plain</stuff>
+          <count>6</count>
+        </li>
         <!-- Game start dialog -->
         <li Class="ScenPart_GameStartDialog">
           <def>GameStartDialog</def>
@@ -165,6 +171,12 @@
           <thingDef>SmokeleafJoint</thingDef>
           <allowRoofed>false</allowRoofed>
           <count>2</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined" MayRequire="zwei2stein.TribalAmulets">
+          <def>StartingThing_Defined</def>
+          <thingDef>TribalAmulets_Amulet_Smokeleaf</thingDef>
+          <stuff>Leather_Plain</stuff>
+          <count>1</count>
         </li>
         <!-- Game start dialog -->
         <li Class="ScenPart_GameStartDialog">
