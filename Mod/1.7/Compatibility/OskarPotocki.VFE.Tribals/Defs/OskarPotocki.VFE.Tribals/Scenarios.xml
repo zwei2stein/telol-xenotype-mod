@@ -14,7 +14,7 @@
 		<parts>
 			<li Class="ScenPart_ConfigPage_ConfigureStartingPawns_Xenotypes">
 				<def>ConfigurePawnsXenotypes</def>
-				<customSummary>Start with tree Telol.</customSummary>
+				<customSummary>Start with three Telol.</customSummary>
 				<pawnChoiceCount>3</pawnChoiceCount>
 				<xenotypeCounts>
 					<li>
@@ -68,7 +68,7 @@
 			</li>
 			<li Class="ScenPart_GameStartDialog">
 				<def>GameStartDialog</def>
-				<text>They have arrived scattered and with nothing, but found each other.\n\nThis new world has given Telol harsh lessons already. They have mastered fire and are ready for more.\n\nNow, they have just started to from community and are facing dangers together.</text>
+				<text>They have arrived scattered and with nothing, but found each other.\n\nThis new world has given Telol harsh lessons already. They have mastered fire and are ready for more.\n\nNow, they have just started to form community and are facing dangers together.</text>
 				<closeSound>VFET_GameStartSting_WildMen</closeSound>
 			</li>
 			<li Class="ScenPart_CreateIncident">

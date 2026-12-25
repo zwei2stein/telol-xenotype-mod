@@ -26,9 +26,6 @@
 			<li MayRequire="Ludeon.RimWorld.Ideology">Nudity_Male_CoveringAnythingButGroinDisapproved</li>
 			<li MayRequire="Ludeon.RimWorld.Ideology">Nudity_Female_CoveringAnythingButGroinDisapproved</li>
 		</disallowedPrecepts>
-		<requiredMemes>
-			<li MayRequire="Ludeon.RimWorld.Ideology">HighLife</li>
-		</requiredMemes>
 		<backstoryFilters>
 			<li>
 				<categories>
