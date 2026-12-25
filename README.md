@@ -21,6 +21,8 @@ Steam workshop link: <https://steamcommunity.com/sharedfiles/filedetails/?id=370
 
 ![](/Publishing/features_04.png)
 
+![](/Publishing/features_vfet_05)
+
 ### Steam mod page info
 
 [Steam blurb text is in this repo](/Publishing/steam.txt)

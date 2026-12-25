@@ -4,13 +4,13 @@ A tribal-focused custom xenotype.
 
 Suggested to be run with "High Life" and "Preferred Xenotype" ideologion precept.
 
-[img=https://i.imgur.com/sgCpHDQ.png]
+[img=https://i.imgur.com/LmxzWDS.png]
 
-[img=https://i.imgur.com/x9IzBqy.png]
+[img=https://i.imgur.com/RTYgJby.png]
 
-[img=https://i.imgur.com/f98lVUr.png]
+[img=https://i.imgur.com/6xcVvdS.png]
 
-[img=https://i.imgur.com/QAhcTdf.png]
+[img=https://i.imgur.com/yuaAmvM.png]
 
 [h2]Features[/h2]
 
@@ -41,7 +41,9 @@ So I made this mod to fix that. Feel free to clone it for your own xenotype.
 [list]
     [*]Vanilla Factions Expanded - Tribals: Wild Men start scenario (animal tech level)
     [*]Tribal Amulets - Telol starting scenarios include smokeleaf amulets.
-[/list]    
+[/list]
+
+[img=https://i.imgur.com/UGikaSQ.png]
     
 [h3]Bonus cognitive injury response gene traits with[/h3]
 

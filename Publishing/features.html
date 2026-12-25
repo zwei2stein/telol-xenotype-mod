@@ -5,23 +5,20 @@
     <meta name="viewport" content="width=950">
     <title>Telol Xenotype Mod - Features</title>
     <style>
-        /* ===== ROOT STYLES ===== */
+        /* Tribal rawhide style, shared with Tribal Amulets and Tribal Trophies feature pages. */
         :root {
-            --bg-primary: #1b2838;
-            --bg-secondary: #2a3441;
-            --bg-tertiary: #35414f;
-            --text-primary: #c6d4df;
-            --text-secondary: #a0a8b0;
-            --text-muted: #6c7680;
-            --accent-color: #d4a76a;
-            --accent-gold: #f5d78e;
-            --border-color: #4a545c;
-            --shadow-color: rgba(0, 0, 0, 0.3);
-            --row-even: rgba(255, 255, 255, 0.03);
-            --row-odd: rgba(255, 255, 255, 0.01);
+            --parchment: #f8f4e8;
+            --parchment-dark: #e8d8b0;
+            --leather: #a8834e;
+            --leather-light: #b89860;
+            --brown: #8b4513;
+            --text-primary: #3a3a3a;
+            --text-secondary: #4a4a4a;
+            --text-muted: #5a4a3a;
+            --gold: #8b6600;
         }
 
-        /* ===== RESET & BASE ===== */
+        /* ===== ROOT STYLES ===== */
         * {
             margin: 0;
             padding: 0;
@@ -32,16 +29,20 @@
             width: 950px;
             height: auto;
             overflow: visible;
-            background: var(--bg-primary);
+            background: var(--parchment);
         }
 
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: 'Segoe UI', sans-serif;
             color: var(--text-primary);
-            background: var(--bg-primary);
+            background: var(--parchment);
             line-height: 1.5;
             min-width: 950px;
         }
+
+        /* Gentium Book Basic (SIL OFL) for headings, used when installed, Georgia otherwise. */
+        @font-face { font-family: 'Gentium Book Basic'; font-style: normal; font-weight: 400; font-display: swap; src: local('Gentium Book Basic'), local('GentiumBookBasic'); }
+        .section-header h2, .feature-table th, .col-description h4 { font-family: 'Gentium Book Basic', 'Gentium Book Basic Regular', Georgia, serif; font-weight: normal; }
 
         /* ===== LAYOUT ===== */
         .container {
@@ -50,26 +51,34 @@
             padding: 20px;
         }
 
+        /* Each section is a rawhide frame: leather border with a dashed stitching line inside. */
+        .container > section {
+            margin-bottom: 40px;
+            border: 2px solid var(--leather);
+            border-radius: 8px;
+            overflow: hidden;
+            outline: 2px dashed #b4834f;
+            outline-offset: -7px;
+        }
+
         .section-header {
             display: flex;
             align-items: center;
-            gap: 15px;
-            margin: 30px 0 15px 0;
-            padding: 10px 15px;
-            background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-tertiary) 100%);
-            border-left: 3px solid var(--accent-color);
+            gap: 12px;
+            margin: 0;
+            padding: 14px 16px 2px;
+            background: var(--parchment-dark);
         }
 
         .section-header h2 {
-            font-size: 20px;
-            font-weight: 600;
-            color: var(--accent-gold);
+            font-size: 2em;
+            line-height: 1.2;
+            color: var(--brown);
         }
 
         .section-header .icon {
             width: 32px;
             height: 32px;
-            opacity: 0.9;
         }
 
         /* ===== TABLES ===== */
@@ -77,44 +86,40 @@
             width: 100%;
             border-collapse: separate;
             border-spacing: 0;
-            margin: 10px 0;
-            border-radius: 6px;
-            overflow: hidden;
-            background: var(--bg-secondary);
+            font-size: 0.88em;
+        }
+
+        .feature-table > thead > tr {
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='15'%3E%3Cpath fill='%238fc1b8' d='M0.3 0.3h2.4v2.4h-2.4zM3.3 0.3h2.4v2.4h-2.4zM9.3 0.3h2.4v2.4h-2.4zM12.3 0.3h2.4v2.4h-2.4zM15.3 0.3h2.4v2.4h-2.4zM18.3 0.3h2.4v2.4h-2.4zM21.3 0.3h2.4v2.4h-2.4zM24.3 0.3h2.4v2.4h-2.4zM27.3 0.3h2.4v2.4h-2.4zM0.3 3.3h2.4v2.4h-2.4zM12.3 3.3h2.4v2.4h-2.4zM15.3 3.3h2.4v2.4h-2.4zM18.3 3.3h2.4v2.4h-2.4zM24.3 3.3h2.4v2.4h-2.4zM27.3 3.3h2.4v2.4h-2.4zM15.3 6.3h2.4v2.4h-2.4zM27.3 6.3h2.4v2.4h-2.4zM0.3 9.3h2.4v2.4h-2.4zM12.3 9.3h2.4v2.4h-2.4zM15.3 9.3h2.4v2.4h-2.4zM18.3 9.3h2.4v2.4h-2.4zM24.3 9.3h2.4v2.4h-2.4zM27.3 9.3h2.4v2.4h-2.4zM0.3 12.3h2.4v2.4h-2.4zM3.3 12.3h2.4v2.4h-2.4zM9.3 12.3h2.4v2.4h-2.4zM12.3 12.3h2.4v2.4h-2.4zM15.3 12.3h2.4v2.4h-2.4zM18.3 12.3h2.4v2.4h-2.4zM21.3 12.3h2.4v2.4h-2.4zM24.3 12.3h2.4v2.4h-2.4zM27.3 12.3h2.4v2.4h-2.4z'/%3E%3Cpath fill='%23a8322a' d='M6.3 0.3h2.4v2.4h-2.4zM3.3 3.3h2.4v2.4h-2.4zM9.3 3.3h2.4v2.4h-2.4zM0.3 6.3h2.4v2.4h-2.4zM12.3 6.3h2.4v2.4h-2.4zM21.3 6.3h2.4v2.4h-2.4zM3.3 9.3h2.4v2.4h-2.4zM9.3 9.3h2.4v2.4h-2.4zM6.3 12.3h2.4v2.4h-2.4z'/%3E%3Cpath fill='%23d39a2c' d='M6.3 3.3h2.4v2.4h-2.4zM3.3 6.3h2.4v2.4h-2.4zM9.3 6.3h2.4v2.4h-2.4zM6.3 9.3h2.4v2.4h-2.4z'/%3E%3Cpath fill='%23f3ead6' d='M21.3 3.3h2.4v2.4h-2.4zM18.3 6.3h2.4v2.4h-2.4zM24.3 6.3h2.4v2.4h-2.4zM21.3 9.3h2.4v2.4h-2.4z'/%3E%3Cpath fill='%232a1d14' d='M6.3 6.3h2.4v2.4h-2.4z'/%3E%3C/svg%3E") left bottom / 30px 15px repeat-x, var(--parchment-dark);
         }
 
         .feature-table th {
-            background: linear-gradient(180deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%);
-            color: var(--text-secondary);
-            font-size: 14px;
-            font-weight: 600;
             text-align: left;
-            padding: 12px 15px;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            border-bottom: 2px solid var(--border-color);
+            padding: 12px 12px 27px;
+            color: var(--brown);
+            font-size: 1.25em;
+            background: transparent;
         }
 
-        .feature-table td {
-            padding: 12px 15px;
-            border-bottom: 1px solid var(--border-color);
+        .feature-table > tbody > tr > td {
+            padding: 10px 12px 18px;
             vertical-align: middle;
         }
 
-        .feature-table tr:last-child td {
-            border-bottom: none;
+        .feature-table > tbody > tr {
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='8'%3E%3Cg stroke='%232e2621' stroke-width='0.6'%3E%3Cpath d='M0 8 L6 0 L12 8 Z' fill='%23c99a2e'/%3E%3Cpath d='M6 0 L18 0 L12 8 Z' fill='%234f6b62'/%3E%3Cpath d='M12 8 L18 0 L24 8 Z' fill='%239c3b23'/%3E%3Cpath d='M18 0 L24 0 L24 8 Z M0 0 L6 0 L0 8 Z' fill='%234f6b62'/%3E%3C/g%3E%3C/svg%3E") left bottom / 24px 8px repeat-x;
         }
 
-        .feature-table tr:nth-child(even) {
-            background: var(--row-even);
+        .feature-table > tbody > tr:nth-child(even) {
+            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='8'%3E%3Cg stroke='%232e2621' stroke-width='0.6'%3E%3Cpath d='M0 8 L6 0 L12 8 Z' fill='%23c99a2e'/%3E%3Cpath d='M6 0 L18 0 L12 8 Z' fill='%234f6b62'/%3E%3Cpath d='M12 8 L18 0 L24 8 Z' fill='%239c3b23'/%3E%3Cpath d='M18 0 L24 0 L24 8 Z M0 0 L6 0 L0 8 Z' fill='%234f6b62'/%3E%3C/g%3E%3C/svg%3E") left bottom / 24px 8px repeat-x, rgba(248, 244, 232, 0.8);
         }
 
-        .feature-table tr:nth-child(odd) {
-            background: var(--row-odd);
+        .feature-table > tbody > tr:last-child {
+            background-image: none;
         }
 
-        .feature-table tr:hover {
-            background: rgba(212, 167, 106, 0.1) !important;
+        .feature-table > tbody > tr:last-child > td {
+            padding-bottom: 10px;
         }
 
         /* ===== COLUMN: GRAPHIC ===== */
@@ -129,7 +134,7 @@
             max-height: 64px;
             image-rendering: -moz-crisp-edges;
             image-rendering: crisp-edges;
-            filter: drop-shadow(1px 1px 2px rgba(0, 0, 0, 0.5));
+            filter: drop-shadow(1px 1px 2px rgba(60, 40, 20, 0.45));
         }
 
         .col-graphic .icon-small {
@@ -142,17 +147,35 @@
             height: 64px;
         }
 
+        /* Number badge for scenarios, styled like a leather medallion. */
+        .count-badge {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            border: 2px solid var(--leather);
+            outline: 2px dashed #b4834f;
+            outline-offset: -6px;
+            background: radial-gradient(circle at 35% 30%, #f3ead6 0%, var(--parchment-dark) 100%);
+            color: var(--brown);
+            font-family: 'Gentium Book Basic', 'Gentium Book Basic Regular', Georgia, serif;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
         /* ===== COLUMN: DESCRIPTION ===== */
         .col-description {
             width: 350px;
-            font-size: 14px;
             line-height: 1.5;
         }
 
         .col-description h4 {
-            font-size: 15px;
-            font-weight: 600;
-            color: var(--accent-gold);
+            font-size: 1.5em;
+            line-height: 1.2;
+            color: var(--brown);
             margin-bottom: 4px;
         }
 
@@ -161,21 +184,30 @@
             margin: 0;
         }
 
+        .col-description p + p {
+            margin-top: 6px;
+        }
+
+        .col-description strong {
+            color: var(--text-primary);
+        }
+
         .col-description .tag {
             display: inline-block;
             font-size: 11px;
-            color: var(--text-muted);
-            background: var(--bg-tertiary);
-            padding: 2px 8px;
-            border-radius: 10px;
+            color: #5a3a1a;
+            font-weight: 600;
+            background: rgba(255, 255, 255, 0.6);
+            border: 1px solid var(--leather-light);
+            padding: 1px 8px;
+            border-radius: 4px;
             margin-right: 6px;
-            margin-top: 4px;
+            margin-top: 6px;
         }
 
         /* ===== COLUMN: COST ===== */
         .col-cost {
             width: 180px;
-            font-size: 13px;
         }
 
         .col-cost table {
@@ -196,20 +228,19 @@
         }
 
         .col-cost .cost-amount {
-            color: var(--accent-gold);
-            font-weight: 600;
+            color: var(--brown);
+            font-weight: bold;
         }
 
         .col-cost .no-cost {
-            color: var(--text-muted);
-            font-style: italic;
+            color: #5a3a1a;
+            font-weight: 500;
             font-size: 12px;
         }
 
         /* ===== COLUMN: FEATURES ===== */
         .col-features {
             width: 320px;
-            font-size: 13px;
         }
 
         .col-features ul {
@@ -219,26 +250,22 @@
         }
 
         .col-features li {
-            padding: 3px 0;
-            padding-left: 18px;
+            padding: 2px 0 2px 16px;
             position: relative;
-            color: var(--text-secondary);
+            color: var(--text-muted);
         }
 
         .col-features li::before {
-            content: '';
+            content: '\2022';
             position: absolute;
             left: 0;
-            top: 8px;
-            width: 6px;
-            height: 6px;
-            border-radius: 50%;
-            background: var(--accent-color);
-            opacity: 0.7;
+            color: var(--brown);
+            font-size: 1.2em;
+            line-height: 1.3;
         }
 
         .col-features li strong {
-            color: var(--accent-gold);
+            color: var(--brown);
         }
 
         /* ===== SPECIFIC SECTIONS ===== */
@@ -308,19 +335,24 @@
             }
         }
 
+        /* Sections are framed boxes now, so the old divider lines are not needed. */
         .divider {
-            height: 1px;
-            background: var(--border-color);
-            margin: 25px 0;
-            opacity: 0.5;
+            display: none;
         }
 
         .note {
             font-size: 11px;
-            color: var(--text-muted);
+            color: var(--gold);
             font-style: italic;
             margin-top: 5px;
         }
+
+        .cost-row .cost-icon { width: 20px; height: 20px; background-size: contain; background-repeat: no-repeat; background-position: center; flex-shrink: 0; }
+        .cost-row { display: flex; align-items: center; gap: 6px; }
+        .cost-row .cost-amount { color: var(--brown); font-weight: bold; min-width: 24px; text-align: right; }
+        .cost-row .cost-material-name { color: var(--text-primary); }
+
+
     </style>
 </head>
 <body>
@@ -351,13 +383,12 @@
                 <td class="col-description">
                     <h4>Telol</h4>
                     <p>Designed to be easily controllable, <strong>Telols have multiple weaknesses</strong>. They were designed to be pests - adaptive, hardy, resistant to dangers of nature, breeding fast and living long. They thrive in cold, hostile environments and outcompete other colonizers by attrition.</p>
-                    <p class="note">Requires <strong>Biotech DLC</strong></p>
                 </td>
                 <td class="col-features">
                     <ul>
                         <li><strong>Weak against fire</strong> (FireWeakness, FireTerror)</li>
                         <li><strong>Strong against nature</strong> (Superclotting, Immunity - Strong)</li>
-                        <li>Adaptive and carefull (Fast learning, Slow wound healing)</li>
+                        <li>Adaptive and careful (Fast learning, Slow wound healing)</li>
                         <li>Aggressive but peaceful internally</li>
                         <li><strong>Chemical dependency:</strong> Smokeleaf</li>
                         <li>Extended lifespan (Ageless gene)</li>
@@ -397,25 +428,14 @@
                 <td class="col-description">
                     <h4>Nocturnal</h4>
                     <p>Carriers of this gene are adapted to nighttime and being outdoors during night activates their <strong>predatory instincts</strong>.</p>
-                    <span class="tag">Miscellaneous</span>
                 </td>
                 <td class="col-cost">
-                    <table>
-                        <tr>
-                            <td class="cost-amount">1</td>
-                            <td>Complexity</td>
-                            <td></td>
-                        </tr>
-                        <tr>
-                            <td class="cost-amount">1</td>
-                            <td>Metabolism</td>
-                            <td></td>
-                        </tr>
-                    </table>
-                    <span class="note">Forced Trait: Night Owl</span>
+                    <div class="cost-row"><span class="cost-amount">1</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Complexity.png');"></span><span class="cost-material-name">Complexity</span></div>
+                    <div class="cost-row"><span class="cost-amount">1</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Metabolism.png');"></span><span class="cost-material-name">Metabolism</span></div>
                 </td>
                 <td class="col-features">
                     <ul>
+                        <li>Forced Trait: Night Owl</li>
                         <li>+25% <strong>Global Work Speed</strong> in darkness outside</li>
                         <li>+25% <strong>Plant Work Speed</strong> in darkness outside</li>
                         <li>+50% <strong>Hunting Stealth</strong> in darkness outside</li>
@@ -431,22 +451,10 @@
                 <td class="col-description">
                     <h4>Cognitive Injury Response</h4>
                     <p>When suffering catastrophic injury, a hardcoded cognitive response activates and the carrier of this gene <strong>adapts</strong>.</p>
-                    <span class="tag">Miscellaneous</span>
                 </td>
                 <td class="col-cost">
-                    <table>
-                        <tr>
-                            <td class="cost-amount">2</td>
-                            <td>Complexity</td>
-                            <td></td>
-                        </tr>
-                        <tr>
-                            <td class="cost-amount">-1</td>
-                            <td>Metabolism</td>
-                            <td></td>
-                        </tr>
-                    </table>
-                    <span class="note">Configurable: Cooldown, Max Traits, Chance</span>
+                    <div class="cost-row"><span class="cost-amount">2</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Complexity.png');"></span><span class="cost-material-name">Complexity</span></div>
+                    <div class="cost-row"><span class="cost-amount">-1</span><span class="cost-icon" style="background-image: url('./Assets/Icons/Metabolism.png');"></span><span class="cost-material-name">Metabolism</span></div>
                 </td>
                 <td class="col-features">
                     <ul>
@@ -484,9 +492,7 @@
             <tbody>
             <tr>
                 <td class="col-graphic">
-                    <div style="width: 64px; height: 64px; background: linear-gradient(135deg, #4a5c6a 0%, #2a3441 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 2px solid var(--accent-color);">
-                        <span style="color: var(--accent-gold); font-size: 24px; font-weight: bold;">6</span>
-                    </div>
+                    <div class="count-badge">6</div>
                 </td>
                 <td class="col-description">
                     <h4>Telol Tribe Arrival</h4>
@@ -497,6 +503,7 @@
                     <span class="no-cost">Starts with:</span>
                     <ul style="list-style: none; padding: 0; margin-top: 5px;">
                         <li>6x Smokeleaf Joint</li>
+                        <li>6x Smokeleaf Amulet (with Tribal Amulets)</li>
                         <li>5x Ship Chunk</li>
                     </ul>
                 </td>
@@ -514,9 +521,7 @@
 
             <tr>
                 <td class="col-graphic">
-                    <div style="width: 64px; height: 64px; background: linear-gradient(135deg, #4a5c6a 0%, #2a3441 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 2px solid var(--accent-color);">
-                        <span style="color: var(--accent-gold); font-size: 24px; font-weight: bold;">1</span>
-                    </div>
+                    <div class="count-badge">1</div>
                 </td>
                 <td class="col-description">
                     <h4>Telol Solo Arrival</h4>
@@ -527,6 +532,7 @@
                     <span class="no-cost">Starts with:</span>
                     <ul style="list-style: none; padding: 0; margin-top: 5px;">
                         <li>2x Smokeleaf Joint</li>
+                        <li>1x Smokeleaf Amulet (with Tribal Amulets)</li>
                         <li>2x Ship Chunk</li>
                     </ul>
                 </td>
@@ -538,6 +544,61 @@
                         <li style="padding-left: 25px;">First wave: Days 1-3 (Walk-in)</li>
                         <li style="padding-left: 25px;">Second wave: Days 2-6 (Pod crash)</li>
                         <li style="padding-left: 25px;">Additional waves: Days 5-60+</li>
+                    </ul>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ============================================
+         SECTION: SCENARIOS - VANILLA FACTIONS EXPANDED - TRIBALS
+         ============================================ -->
+    <section class="scenarios-section">
+        <div class="section-header">
+            <h2>Starting Scenario: Vanilla Factions Expanded - Tribals</h2>
+        </div>
+
+        <table class="feature-table">
+            <thead>
+            <tr>
+                <th></th>
+                <th>Description</th>
+                <th>Costs</th>
+                <th>Features & Stats</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td class="col-graphic">
+                    <div class="count-badge">3</div>
+                </td>
+                <td class="col-description">
+                    <h4>Wild Men (Telol)</h4>
+                    <p><strong>Three Telol</strong> who have not yet formed a tribe, rediscovering the basics and building a community. A <strong>very hard</strong> start, but <strong>reinforcements are on the way</strong>. Telol have a genetic smokeleaf dependency, so start production in time.</p>
+                    <span class="tag">Wildmen+</span>
+                    <span class="tag">Requires Vanilla Factions Expanded - Tribals</span>
+                </td>
+                <td class="col-cost">
+                    <span class="no-cost">Starts with:</span>
+                    <ul style="list-style: none; padding: 0; margin-top: 5px;">
+                        <li>4x Smokeleaf Joint</li>
+                        <li>3x Smokeleaf Amulet (with Tribal Amulets)</li>
+                        <li>1x Stake (good quality)</li>
+                        <li>220x Wood</li>
+                    </ul>
+                </td>
+                <td class="col-features">
+                    <ul>
+                        <li><strong>Start with three Telol pawns</strong></li>
+                        <li><strong>Starting Research:</strong> Wild Men start (Vanilla Factions Expanded - Tribals)</li>
+                        <li><strong>Player Faction:</strong> Wild Telol, animal tech level</li>
+                        <li><strong>Hungry start:</strong> food need starts at 0-15%, 50% chance of malnutrition</li>
+                        <li><strong>Reinforcements arrive over time:</strong></li>
+                        <li style="padding-left: 25px;">First wave: Days 1-3 (Walk-in)</li>
+                        <li style="padding-left: 25px;">Additional waves: Days 4-60+ (Walk-in)</li>
                     </ul>
                 </td>
             </tr>
