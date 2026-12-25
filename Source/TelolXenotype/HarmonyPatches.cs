@@ -40,6 +40,9 @@ namespace TelolRace
             if (response == null)
                 return;
 
+            if (Current.ProgramState != ProgramState.Playing || PawnGenerator.IsBeingGenerated(pawn))
+                return;
+
             pawn.health.hediffSet.TryGetHediff(HediffDefOf.Anesthetic, out var hediffAnesthetic);
             if (hediffAnesthetic != null)
                 return;
@@ -81,6 +84,9 @@ namespace TelolRace
 
             var response = pawn?.genes?.GetFirstGeneOfType<Gene_CognitiveInjuryResponse>();
             if (response == null)
+                return;
+            
+            if (Current.ProgramState != ProgramState.Playing || PawnGenerator.IsBeingGenerated(pawn))
                 return;
 
             var trigger = response.FindTrigger(hediff.def);

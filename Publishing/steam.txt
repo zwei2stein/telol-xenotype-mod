@@ -38,6 +38,10 @@ So I made this mod to fix that. Feel free to clone it for your own xenotype.
 
 [h2]Mod compatibility[/h2]
 
+[list]
+    [*]Vanilla Factions Expanded - Tribals - animal tech level start scenario.
+[/list]    
+    
 [h3]Bonus cognitive injury response gene traits with[/h3]
 
 [list]
