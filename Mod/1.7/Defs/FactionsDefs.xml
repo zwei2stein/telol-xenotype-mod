@@ -63,6 +63,9 @@
         <allowedCultures>
             <li>TelolXenotype_Telolian</li>
         </allowedCultures>
+        <requiredMemes>
+            <li MayRequire="Ludeon.RimWorld.Ideology">HighLife</li>
+        </requiredMemes>
         <backstoryFilters>
             <li>
                 <categories>

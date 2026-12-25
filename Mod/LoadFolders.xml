@@ -7,5 +7,7 @@
     <v1.7>
         <li>/</li>
         <li>1.7</li>
+
+        <li IfModActive="OskarPotocki.VFE.Tribals">1.7/Compatibility/OskarPotocki.VFE.Tribals</li>
     </v1.7>
 </loadFolders>
