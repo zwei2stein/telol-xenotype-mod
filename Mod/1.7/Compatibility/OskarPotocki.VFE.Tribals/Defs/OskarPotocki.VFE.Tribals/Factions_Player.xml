@@ -1,10 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  	<FactionDef ParentName="PlayerFactionBase">
+	<FactionDef ParentName="PlayerFactionBase">
 		<defName>TelolXenotype_WildMen</defName>
 		<label>wild telol</label>
-		<description>A player-controlled gathering of wild telol.</description>
+		<description>A player-controlled gathering of wild Telol.</description>
 		<isPlayer>true</isPlayer>
 		<categoryTag>VFET_WildMen</categoryTag>
 		<pawnSingular>native</pawnSingular>
@@ -43,5 +43,5 @@
 			</li>
 		</modExtensions>
 	</FactionDef>
-	
+
 </Defs>

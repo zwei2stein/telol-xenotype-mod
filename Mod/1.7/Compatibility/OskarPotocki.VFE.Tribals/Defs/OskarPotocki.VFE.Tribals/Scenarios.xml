@@ -1,108 +1,108 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
-  <ScenarioDef ParentName="ScenarioBase">
-    <defName>VFET_WildMen</defName>
-    <label>Wild Men (Telol)</label>
-    <description>Pre-tribe ground of Telol, rediscovering basics and forming a community. This is very hard scenario, but there are reinforcements inbound.\n\nNote that Telol have genetic smokeleaf need - are you going to start production in time?</description>
-    <scenario>
-      <summary>A group of Telol people trying to form a tribe. A twist on classic VFE - Tribal experience.</summary>
-		<playerFaction>
-			<def>PlayerFaction</def>
-			<factionDef>VFET_WildMen</factionDef>
-		</playerFaction>
-		<parts>
-			<li Class="ScenPart_ConfigPage_ConfigureStartingPawns_Xenotypes">
-				<def>ConfigurePawnsXenotypes</def>
-				<customSummary>Start with three Telol.</customSummary>
-				<pawnChoiceCount>3</pawnChoiceCount>
-				<xenotypeCounts>
-					<li>
-						<xenotype>TelolRace_Telol</xenotype>
-						<count>3</count>
-						<description>Telol</description>
-						<requiredAtStart>true</requiredAtStart>
-						<allowedDevelopmentalStages>Adult, Child</allowedDevelopmentalStages>
-					</li>
-				</xenotypeCounts>
-			</li>
-			<li Class="ScenPart_PlayerPawnsArriveMethod">
-				<def>PlayerPawnsArriveMethod</def>
-			</li>
-			<li Class="ScenPart_ForcedHediff">
-				<def>ForcedHediff</def>
-				<chance>0.5</chance>
-				<context>PlayerStarter</context>
-				<hediff>Malnutrition</hediff>
-				<severityRange>0~0.495</severityRange>
-			</li>
-			<li Class="ScenPart_SetNeedLevel">
-				<def>SetNeedLevel</def>
-				<chance>1</chance>
-				<context>PlayerStarter</context>
-				<need>Food</need>
-				<levelRange>0~0.1481481</levelRange>
-			</li>
-			<li Class="ScenPart_ScatterThingsAnywhere">
-				<def>ScatterThingsAnywhere</def>
-				<thingDef>SmokeleafJoint</thingDef>
-				<allowRoofed>false</allowRoofed>
-				<count>4</count>
-			</li>
-			<li Class="ScenPart_StartingThing_Defined" MayRequire="zwei2stein.TribalAmulets">
-				<def>StartingThing_Defined</def>
-				<thingDef>TribalAmulets_Amulet_Smokeleaf</thingDef>
-				<stuff>Leather_Plain</stuff>
-				<count>3</count>
-			</li>
-			<li Class="ScenPart_StartingThing_Defined">
-				<def>StartingThing_Defined</def>
-				<thingDef>VFET_Stake</thingDef>
-				<quality>Good</quality>
-			</li>
-			<li Class="ScenPart_ScatterThingsNearPlayerStart">
-				<def>ScatterThingsNearPlayerStart</def>
-				<thingDef>WoodLog</thingDef>
-				<count>220</count>
-				<allowRoofed>True</allowRoofed>
-			</li>
-			<li Class="ScenPart_GameStartDialog">
-				<def>GameStartDialog</def>
-				<text>They have arrived scattered and with nothing, but found each other.\n\nThis new world has given Telol harsh lessons already. They have mastered fire and are ready for more.\n\nNow, they have just started to form community and are facing dangers together.</text>
-				<closeSound>VFET_GameStartSting_WildMen</closeSound>
-			</li>
-			<li Class="ScenPart_CreateIncident">
-				<def>CreateIncident</def>
-				<incident>TelolRace_TelolJoinWalkIn</incident>
-				<minDays>1</minDays>
-				<maxDays>3</maxDays>
-			</li>
-			<li Class="ScenPart_CreateIncident">
-				<def>CreateIncident</def>
-				<incident>TelolRace_TelolJoinWalkIn</incident>
-				<minDays>4</minDays>
-				<maxDays>15</maxDays>
-			</li>
-			<li Class="ScenPart_CreateIncident">
-				<def>CreateIncident</def>
-				<incident>TelolRace_TelolJoinWalkIn</incident>
-				<minDays>16</minDays>
-				<maxDays>45</maxDays>
-			</li>
-			<li Class="ScenPart_CreateIncident">
-				<def>CreateIncident</def>
-				<incident>TelolRace_TelolJoinWalkIn</incident>
-				<minDays>46</minDays>
-				<maxDays>60</maxDays>
-			</li>
-			<li Class="ScenPart_CreateIncident">
-				<def>CreateIncident</def>
-				<incident>TelolRace_TelolJoinWalkIn</incident>
-				<minDays>61</minDays>
-				<maxDays>120</maxDays>
-			</li>
-		</parts>
-    </scenario>
-  </ScenarioDef>
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>VFET_WildMen</defName>
+		<label>Wild Men (Telol)</label>
+		<description>Telol who have not yet formed a tribe, rediscovering the basics and forming a community. This is a very hard scenario, but reinforcements are on the way.\n\nNote that Telol have a genetic smokeleaf dependency. Will you start production in time?</description>
+		<scenario>
+			<summary>A group of Telol trying to form a tribe. A twist on the classic Vanilla Factions Expanded - Tribals start.</summary>
+			<playerFaction>
+				<def>PlayerFaction</def>
+				<factionDef>VFET_WildMen</factionDef>
+			</playerFaction>
+			<parts>
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns_Xenotypes">
+					<def>ConfigurePawnsXenotypes</def>
+					<customSummary>Start with three Telol.</customSummary>
+					<pawnChoiceCount>3</pawnChoiceCount>
+					<xenotypeCounts>
+						<li>
+							<xenotype>TelolRace_Telol</xenotype>
+							<count>3</count>
+							<description>Telol</description>
+							<requiredAtStart>true</requiredAtStart>
+							<allowedDevelopmentalStages>Adult, Child</allowedDevelopmentalStages>
+						</li>
+					</xenotypeCounts>
+				</li>
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+				</li>
+				<li Class="ScenPart_ForcedHediff">
+					<def>ForcedHediff</def>
+					<chance>0.5</chance>
+					<context>PlayerStarter</context>
+					<hediff>Malnutrition</hediff>
+					<severityRange>0~0.495</severityRange>
+				</li>
+				<li Class="ScenPart_SetNeedLevel">
+					<def>SetNeedLevel</def>
+					<chance>1</chance>
+					<context>PlayerStarter</context>
+					<need>Food</need>
+					<levelRange>0~0.1481481</levelRange>
+				</li>
+				<li Class="ScenPart_ScatterThingsAnywhere">
+					<def>ScatterThingsAnywhere</def>
+					<thingDef>SmokeleafJoint</thingDef>
+					<allowRoofed>false</allowRoofed>
+					<count>4</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined" MayRequire="zwei2stein.TribalAmulets">
+					<def>StartingThing_Defined</def>
+					<thingDef>TribalAmulets_Amulet_Smokeleaf</thingDef>
+					<stuff>Leather_Plain</stuff>
+					<count>3</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>VFET_Stake</thingDef>
+					<quality>Good</quality>
+				</li>
+				<li Class="ScenPart_ScatterThingsNearPlayerStart">
+					<def>ScatterThingsNearPlayerStart</def>
+					<thingDef>WoodLog</thingDef>
+					<count>220</count>
+					<allowRoofed>True</allowRoofed>
+				</li>
+				<li Class="ScenPart_GameStartDialog">
+					<def>GameStartDialog</def>
+					<text>They arrived scattered and with nothing, but they found each other.\n\nThis new world has given Telol harsh lessons already. They have mastered fire and are ready for more.\n\nNow they have begun to form a community and face the dangers together.</text>
+					<closeSound>VFET_GameStartSting_WildMen</closeSound>
+				</li>
+				<li Class="ScenPart_CreateIncident">
+					<def>CreateIncident</def>
+					<incident>TelolRace_TelolJoinWalkIn</incident>
+					<minDays>1</minDays>
+					<maxDays>3</maxDays>
+				</li>
+				<li Class="ScenPart_CreateIncident">
+					<def>CreateIncident</def>
+					<incident>TelolRace_TelolJoinWalkIn</incident>
+					<minDays>4</minDays>
+					<maxDays>15</maxDays>
+				</li>
+				<li Class="ScenPart_CreateIncident">
+					<def>CreateIncident</def>
+					<incident>TelolRace_TelolJoinWalkIn</incident>
+					<minDays>16</minDays>
+					<maxDays>45</maxDays>
+				</li>
+				<li Class="ScenPart_CreateIncident">
+					<def>CreateIncident</def>
+					<incident>TelolRace_TelolJoinWalkIn</incident>
+					<minDays>46</minDays>
+					<maxDays>60</maxDays>
+				</li>
+				<li Class="ScenPart_CreateIncident">
+					<def>CreateIncident</def>
+					<incident>TelolRace_TelolJoinWalkIn</incident>
+					<minDays>61</minDays>
+					<maxDays>120</maxDays>
+				</li>
+			</parts>
+		</scenario>
+	</ScenarioDef>
 
 </Defs>
